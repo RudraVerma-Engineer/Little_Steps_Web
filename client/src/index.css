@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-cream text-ink font-body;
+}
+
+h1, h2, h3, h4 {
+  @apply font-display;
+}
+
+::selection {
+  @apply bg-apricot-light;
+}
+
+.btn-primary {
+  @apply inline-flex items-center justify-center gap-2 rounded-full bg-sky px-6 py-3 font-semibold text-white transition hover:bg-sky-dark disabled:opacity-50;
+}
+
+.btn-secondary {
+  @apply inline-flex items-center justify-center gap-2 rounded-full border-2 border-sky px-6 py-3 font-semibold text-sky transition hover:bg-sky-light disabled:opacity-50;
+}
+
+.btn-apricot {
+  @apply inline-flex items-center justify-center gap-2 rounded-full bg-apricot px-6 py-3 font-semibold text-white transition hover:bg-apricot-dark disabled:opacity-50;
+}
+
+.input-field {
+  @apply w-full rounded-xl border border-ink/15 bg-white px-4 py-3 text-sm outline-none transition focus:border-sky focus:ring-2 focus:ring-sky-light;
+}
+
+.card {
+  @apply rounded-2xl border border-ink/10 bg-white shadow-sm;
+}
